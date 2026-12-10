@@ -1,0 +1,124 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F9FD"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Todd Upshaw\nTemperature Conversion"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#173B5E"
+            android:gravity="center"
+            android:layout_marginTop="15dp" />
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/temperature_illustration"
+            android:contentDescription="Thermometer illustration"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter a temperature and select your conversion."
+            android:textSize="16sp"
+            android:textColor="#496174"
+            android:gravity="center"
+            android:layout_marginTop="15dp" />
+
+        <EditText
+            android:id="@+id/temperatureInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter temperature value"
+            android:inputType="numberDecimal|numberSigned"
+            android:singleLine="true"
+            android:minHeight="56dp"
+            android:padding="15dp"
+            android:textSize="18sp"
+            android:layout_marginTop="25dp"
+            android:backgroundTint="#245B91" />
+
+        <Button
+            android:id="@+id/fahrenheitToCelsiusButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fahrenheit (°F) to Celsius (°C)"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#245B91" />
+
+        <Button
+            android:id="@+id/celsiusToFahrenheitButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Celsius (°C) to Fahrenheit (°F)"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#168C91" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="22dp"
+            android:layout_marginTop="25dp"
+            android:background="#E8F3FC">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CONVERTED TEMPERATURE"
+                android:textSize="14sp"
+                android:textColor="#496174" />
+
+            <TextView
+                android:id="@+id/resultText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="--"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#173B5E"
+                android:gravity="center"
+                android:layout_marginTop="10dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/clearButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clear"
+            android:textAllCaps="false"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#718096" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Allowed Temperature Ranges:\n°F: -100 to 250\n°C: -75 to 125"
+            android:textColor="#496174"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
